@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Tanmay&fontSize=60&animation=fadeIn)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Tanmay&fontSize=60&animation=twinkling)
 
 # Hi, I'm Tanmay 👋
 
@@ -23,6 +23,12 @@
 - 🤖 Planning a personal AI agent that runs locally on my machine
 - 📚 Currently learning Python, NumPy, Pandas, HTML, CSS, JavaScript and Verilog HDL
 - 🤝 Open to collaborating with students worldwide on small, useful projects
+
+<div align="center">
+
+![Divider](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=800&center=true&vCenter=true&width=500&lines=Learn.+Build.+Share.;Always+shipping+something+small)
+
+</div>
 
 ## 💻 Tech Stack
 
@@ -53,6 +59,8 @@
 
 ## 📊 GitHub Stats
 
+![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=TAN07MAY&theme=react-dark&area=true&hide_border=true)
+
 <div align="center">
 
 ![Stats](https://github-readme-stats.shion.dev/api?username=TAN07MAY&theme=dark&include_all_commits=false&count_private=false)
@@ -71,3 +79,5 @@
 ![Snake animation](https://raw.githubusercontent.com/TAN07MAY/TAN07MAY/output/snake.svg)
 
 </div>
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer)
